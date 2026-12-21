@@ -1,6 +1,6 @@
 # Hybrid-RAG-end2end: BM25+DPR Hybrid Retrieval in the RAG Training Loop
 
-**Paper:** accepted at the 9th International Conference on Systems Engineering (CIIS 2026), Universidad de Lima. To appear in the ACM International Conference Proceedings Series.
+**Paper:** published open access in the *Proceedings of the 9th International Conference on Systems Engineering: Data Science for Smart Ecosystems* (CIISUL '26), ACM International Conference Proceedings Series, 2026. DOI: [10.1145/3857771.3857783](https://doi.org/10.1145/3857771.3857783)
 
 > **Based on:** Siriwardhana et al., *Improving the Domain Adaptation of Retrieval Augmented Generation (RAG) Models for Open Domain Question Answering*, TACL 2023. ([ACL Anthology](https://aclanthology.org/2023.tacl-1.1/))
 
@@ -87,13 +87,17 @@ Experiments run on a 10% random subset of each training set (SQuAD: 8,760 exampl
 
 ```bibtex
 @inproceedings{manrique2026hybridrag,
-  title     = {Hybrid-RAG-end2end: BM25+DPR Hybrid Retrieval in the RAG Training Loop for Specialized Domain Adaptation},
-  author    = {Manrique Mart{\'i}nez, Luis Manuel and Sotelo Chico, V{\'i}ctor Jes{\'u}s},
-  booktitle = {Proceedings of the 9th International Conference on Systems Engineering (CIIS 2026)},
+  title     = {{Hybrid-RAG-end2end}: {BM25+DPR} Hybrid Retrieval in the {RAG} Training Loop for Specialized Domain Adaptation},
+  author    = {Manrique Mart{\'i}nez, Luis Manuel and Sotelo Chico, Victor Jes{\'u}s},
+  booktitle = {Proceedings of the 9th International Conference on Systems Engineering: Data Science for Smart Ecosystems},
+  series    = {CIISUL '26},
   year      = {2026},
-  address   = {Lima, Peru},
+  articleno = {12},
+  pages     = {1--12},
   publisher = {ACM},
-  series    = {ICPS}
+  address   = {New York, NY, USA},
+  isbn      = {979-8-4007-2592-0},
+  doi       = {10.1145/3857771.3857783}
 }
 ```
 
